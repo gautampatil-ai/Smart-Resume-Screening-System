@@ -1,6 +1,6 @@
 # Smart-Resume-Screening-System
 
-Live Project Link : https://share.streamlit.io/user/gautampatil-ai
+Live Project Link : https://smart-resume-screening-system-vak2edpuxaxdcsxyu3agrj.streamlit.app
 
 
 # ATS Resume Screening Project
